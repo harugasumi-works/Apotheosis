@@ -1,0 +1,3 @@
+displayName = Apotheosis
+author = tokino.yanagi
+version = 0.1
