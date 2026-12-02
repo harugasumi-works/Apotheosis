@@ -10,7 +10,10 @@
 
 	<!-- References -->
 	<ItemGroup>
-		
+		<Reference Include="InnoVault">
+			<HintPath>..\ModReader\InnoVault\InnoVault.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
 	</ItemGroup>
 
 </Project>

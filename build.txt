@@ -1,3 +1,5 @@
 displayName = Apotheosis
-author = tokino.yanagi
+author = 春霞
 version = 0.1
+
+modReferences = InnoVault
