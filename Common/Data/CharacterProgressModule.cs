@@ -8,7 +8,7 @@ namespace Apotheosis.Common.Data
     {
         // Character level and experience
         public int CharacterLevel = 1;
-        public int Experience = 0;
+        public double Experience = 0;
 
         // Attribute allocations
         public int Strength = 0;
